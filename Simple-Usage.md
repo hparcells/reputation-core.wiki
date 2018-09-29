@@ -17,7 +17,7 @@ Where modulePath is the path to all the command modules, and token is your bot t
 
 Below is an example module file inside of the modules folder.
 
-**ping.mod.js**
+**modules/ping.mod.js**
 ```js
 exports.id = "ping";
 exports.onLoad = api => {
